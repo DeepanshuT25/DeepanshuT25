@@ -1,6 +1,6 @@
 # Hi there, I'm Deepanshu Chauhan! 👋
 
-🎓 **3rd Year Computer Science Student**  
+🎓 **Final Year Computer Science Student**  
 🌱 Always eager to learn and explore real-world scenarios  
 🤝 Contributor at **GirlScript Summer of Code (GSSOC)**
 
