@@ -1,92 +1,117 @@
-# Hi, I'm Deepanshu Chauhan! 👋
+# 👋 Hi, I'm Deepanshu Chauhan!
 
-### Computer Science & Engineering Undergraduate | Full-Stack Developer | Python & Machine Learning Enthusiast
+### 💻 Computer Science Undergraduate | Full-Stack Developer | AI/ML Enthusiast
 
-I'm a Computer Science undergraduate at **Bundelkhand Institute of Engineering and Technology, Jhansi (2023–2027)**, passionate about building practical software solutions and exploring emerging technologies.
+I'm a Computer Science and Engineering undergraduate at **Bundelkhand Institute of Engineering and Technology, Jhansi (2023–2027)**, passionate about building scalable applications, exploring AI technologies, and solving real-world problems through code.
 
-- 💻 Interested in Full-Stack Development and Machine Learning.
-- 🌱 Currently strengthening my skills in Data Structures & Algorithms and software development.
-- 🤝 Open-source contributor at **GirlScript Summer of Code (GSSoC)**.
-- 🚀 Enjoy building real-world applications and solving problems through code.
+- 🚀 Interested in Full-Stack Development, Artificial Intelligence and Machine Learning.
+- 🤖 Exploring LLMs, Retrieval-Augmented Generation (RAG) and AI Agents.
+- 🌱 Continuously learning and building practical software solutions.
+- 🤝 Open-source contributor at GirlScript Summer of Code (GSSoC).
+- 🏆 Participated in Google Gen-AI Hackathon and qualified for the semifinal round.
 - 📍 Uttar Pradesh, India.
 
 ---
 
 ## 🚀 Tech Stack & Tools
 
-**Programming Languages**
+### 💻 Programming Languages
 
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=cpp,js,python](https://skillicons.dev/icons?i=cpp,js,python)" /> \</p>
 
-**Frontend Development**
+\<p align="left">   \<img src="[https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge\&logo=postgresql\&logoColor=white)" /> \</p>
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+### 🎨 Frontend Development
 
-**Backend & Database**
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=html,css,tailwind,react](https://skillicons.dev/icons?i=html,css,tailwind,react)" /> \</p>
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+### ⚙️ Backend Development
 
-**Data Science & Tools**
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=nodejs,express](https://skillicons.dev/icons?i=nodejs,express)" /> \</p>
 
-![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+### 🗄️ Databases
+
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=mongodb,postgresql](https://skillicons.dev/icons?i=mongodb,postgresql)" /> \</p>
+
+### 🤖 AI / Machine Learning
+
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=python,sklearn](https://skillicons.dev/icons?i=python,sklearn)" />   \<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)" /> \</p>
+
+### 🧠 Generative AI Technologies
+
+\<p align="left">   \<img src="[https://img.shields.io/badge/LLMs-412991?style=for-the-badge&logo=openai&logoColor=white](https://img.shields.io/badge/LLMs-412991?style=for-the-badge\&logo=openai\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/RAG-00897B?style=for-the-badge&logo=databricks&logoColor=white](https://img.shields.io/badge/RAG-00897B?style=for-the-badge\&logo=databricks\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/AI_Agents-6A5ACD?style=for-the-badge&logo=probot&logoColor=white](https://img.shields.io/badge/AI_Agents-6A5ACD?style=for-the-badge\&logo=probot\&logoColor=white)" /> \</p>
+
+### ☁️ Cloud & DevOps
+
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=docker,githubactions,nginx,git,github](https://skillicons.dev/icons?i=docker,githubactions,nginx,git,github)" /> \</p>
+
+### 🔐 Authentication & Architecture
+
+\<p align="left">   \<img src="[https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white](https://img.shields.io/badge/JWT-000000?style=for-the-badge\&logo=jsonwebtokens\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/OAuth_2.0-4285F4?style=for-the-badge&logo=auth0&logoColor=white](https://img.shields.io/badge/OAuth_2.0-4285F4?style=for-the-badge\&logo=auth0\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Microservices-2496ED?style=for-the-badge&logo=docker&logoColor=white](https://img.shields.io/badge/Microservices-2496ED?style=for-the-badge\&logo=docker\&logoColor=white)" /> \</p>
+
+### 🎨 Design Tools
+
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=figma,canva](https://skillicons.dev/icons?i=figma,canva)" /> \</p>
 
 ---
 
 ## 💡 Featured Projects
 
 ### ⚖️ LegalHub
+
 A web application designed to simplify legal concepts, provide legal documents, and educate users about their rights.
 
-- Built using JavaScript, Node.js, Express.js, and MongoDB.
+- Developed using JavaScript, Node.js, Express.js and MongoDB.
 - Integrated OAuth 2.0 authentication.
-- Developed dynamic and interactive web pages.
-- Deployed on Vercel.
+- Built dynamic and interactive web pages.
+- Deployed the application on Vercel.
 
-🔗 [GitHub Repository](https://github.com/DeepanshuT25/LegalHuB)
+🔗 [**View Repository**](https://github.com/DeepanshuT25/LegalHuB)
 
 ### 📩 Spam Message Identifier
-A machine learning application that classifies messages and emails as Spam or Ham.
 
-- Built using Python, Scikit-learn, Pandas, and NumPy.
+A machine learning application that automatically classifies messages and emails as Spam or Ham.
+
+- Built using Python, Scikit-learn, Pandas and NumPy.
 - Implemented data preprocessing and model evaluation.
 - Developed an interactive interface using Streamlit.
-- Deployed on Streamlit Cloud.
+- Deployed using Streamlit Cloud.
 
-🔗 [GitHub Repository](https://github.com/DeepanshuT25/spam-detector)
+🔗 [**View Repository**](https://github.com/DeepanshuT25/spam-detector)
 
-### 🔐 Password Generator
-A customizable password generation web application.
+### 🔍 ComplaintLens
 
-- Built using React.js, Node.js, and JavaScript.
-- Implemented customizable password criteria.
-- Added password strength indicators and clipboard functionality.
-- Used React hooks and browser local storage.
+An NLP-based machine learning application that categorizes financial complaint narratives into seven product categories.
 
-🔗 [GitHub Repository](https://github.com/DeepanshuT25/PasswordGenerator)
+- Built using Python, Pandas, Scikit-learn and TF-IDF.
+- Implemented Logistic Regression and LinearSVC models.
+- Achieved **83.53% accuracy** and **0.8281 macro F1** on a chronological holdout set.
+- Developed an interactive Streamlit application displaying predicted categories and class probabilities.
+- Serialized the ML pipeline using Joblib.
+
+🔗 [**View Repository**](https://github.com/DeepanshuT25/ComplaintLens)
 
 ---
 
 ## 💼 Experience
 
-**Subject Matter Expert Intern**
+### Subject Matter Expert Intern
 
-*May 2023 – August 2023*
+**May 2023 – August 2025**
 
-- Resolved 300+ student queries across technical and other domains.
-- Explained complex concepts through structured and clear solutions.
+- Resolved **1,000+ student queries** across technical and other domains.
+- Explained complex concepts through detailed explanations and real-time support.
 - Collaborated with academic teams to deliver quality solutions.
-- Contributed to content development and platform engagement.
+- Contributed to content development to improve platform engagement and retention.
+
+---
+
+## 🏆 Achievements & Certifications
+
+- 🥇 Participated in Google Gen-AI Hackathon as a Developer and qualified for the semifinal round.
+- ☁️ Microsoft Certified: Azure AI Fundamentals.
+- 💻 Solved **500+ coding problems** across different platforms.
+- 🤝 Contributor at GirlScript Summer of Code (GSSoC).
 
 ---
 
@@ -100,23 +125,26 @@ A customizable password generation web application.
 
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=DeepanshuT25&show_icons=true&theme=tokyonight&hide_border=true)
+\<p align="center">
+&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=DeepanshuT25&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=DeepanshuT25\&show_icons=true\&theme=tokyonight\&hide_border=true)" />
+&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=DeepanshuT25&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=DeepanshuT25\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+\</p>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=DeepanshuT25&layout=compact&theme=tokyonight&hide_border=true)
+\<p align="center">
+&#x20; \<img width="95%" src="[https://github-readme-streak-stats.herokuapp.com/?user=DeepanshuT25&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=DeepanshuT25\&theme=tokyonight\&hide_border=true)" />
+\</p>
 
 ---
 
 ## 🤝 Connect With Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/deepanshu-chauhan-89231a297)
+\<p align="left">   \<a href="[https://www.linkedin.com/in/deepanshu-chauhan-89231a297](https://www.linkedin.com/in/deepanshu-chauhan-89231a297)">     \<img src="[https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="[https://github.com/DeepanshuT25](https://github.com/DeepanshuT25)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="mailto\:deepanshuchauhan1211\@gmail.com">     \<img src="[https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a> \</p>
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DeepanshuT25)
-
-📧 **Email:** deepanshuchauhan1211@gmail.com
+📧 **Email:** [deepanshuchauhan1211@gmail.com](mailto\:deepanshuchauhan1211@gmail.com)
 
 ---
 
-### ⚡ A Quote I Believe In
+## ⚡ Fun Fact
 
 > "The best way to predict the future is to invent it." — Alan Kay
 
