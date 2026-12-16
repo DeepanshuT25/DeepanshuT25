@@ -16,55 +16,63 @@ I'm a Computer Science and Engineering undergraduate at **Bundelkhand Institute 
 ## 🚀 Tech Stack & Tools
 
 ### 💻 Programming Languages
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=cpp,js,python" />
-</p>
+
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=cpp,js,python](https://skillicons.dev/icons?i=cpp,js,python)" alt="C++, JavaScript, Python" />
+\</p>
 
 ### 🎨 Frontend Development
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,tailwind,react" />
-</p>
+
+\<p align="left">   \<img src="[https://skillicons.dev/icons?i=html,css,tailwind,react](https://skillicons.dev/icons?i=html,css,tailwind,react)" alt="HTML, CSS, Tailwind, React" /> \</p>
 
 ### ⚙️ Backend Development
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=nodejs,express" />
-</p>
+
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,express](https://skillicons.dev/icons?i=nodejs,express)" alt="Node.js, Express.js" />
+\</p>
 
 ### 🗄️ Databases
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=mongodb,postgresql" />
-</p>
+
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=mongodb,postgresql](https://skillicons.dev/icons?i=mongodb,postgresql)" alt="MongoDB, PostgreSQL" />
+\</p>
 
 ### 🤖 AI / Machine Learning
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,sklearn" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-</p>
+
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=python,sklearn](https://skillicons.dev/icons?i=python,sklearn)" alt="Python, Scikit-learn" />
+&#x20; \<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)" alt="Pandas" />
+&#x20; \<img src="[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)" alt="NumPy" />
+\</p>
 
 ### 🧠 Generative AI Technologies
-<p align="left">
-  <img src="https://img.shields.io/badge/LLMs-412991?style=for-the-badge&logo=openai&logoColor=white" />
-  <img src="https://img.shields.io/badge/RAG-00897B?style=for-the-badge&logo=databricks&logoColor=white" />
-  <img src="https://img.shields.io/badge/AI_Agents-6A5ACD?style=for-the-badge&logo=probot&logoColor=white" />
-</p>
+
+\<p align="left">
+&#x20; \<img src="[https://img.shields.io/badge/LLMs-412991?style=for-the-badge&logo=openai&logoColor=white](https://img.shields.io/badge/LLMs-412991?style=for-the-badge\&logo=openai\&logoColor=white)" alt="LLMs" />
+&#x20; \<img src="[https://img.shields.io/badge/RAG-00897B?style=for-the-badge&logo=databricks&logoColor=white](https://img.shields.io/badge/RAG-00897B?style=for-the-badge\&logo=databricks\&logoColor=white)" alt="RAG" />
+&#x20; \<img src="[https://img.shields.io/badge/AI_Agents-6A5ACD?style=for-the-badge&logo=probot&logoColor=white](https://img.shields.io/badge/AI_Agents-6A5ACD?style=for-the-badge\&logo=probot\&logoColor=white)" alt="AI Agents" />
+\</p>
 
 ### ☁️ Cloud & DevOps
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=docker,githubactions,nginx,git,github" />
-</p>
+
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=docker,githubactions,nginx,git,github](https://skillicons.dev/icons?i=docker,githubactions,nginx,git,github)" alt="Docker, GitHub Actions, Nginx, Git, GitHub" />
+\</p>
 
 ### 🔐 Authentication & Architecture
-<p align="left">
-  <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" />
-  <img src="https://img.shields.io/badge/OAuth_2.0-4285F4?style=for-the-badge&logo=auth0&logoColor=white" />
-  <img src="https://img.shields.io/badge/Microservices-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-</p>
+
+\<p align="left">
+&#x20; \<img src="[https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white](https://img.shields.io/badge/JWT-000000?style=for-the-badge\&logo=jsonwebtokens\&logoColor=white)" alt="JWT" />
+&#x20; \<img src="[https://img.shields.io/badge/OAuth_2.0-4285F4?style=for-the-badge&logo=auth0&logoColor=white](https://img.shields.io/badge/OAuth_2.0-4285F4?style=for-the-badge\&logo=auth0\&logoColor=white)" alt="OAuth 2.0" />
+&#x20; \<img src="[https://img.shields.io/badge/Microservices-2496ED?style=for-the-badge&logo=docker&logoColor=white](https://img.shields.io/badge/Microservices-2496ED?style=for-the-badge\&logo=docker\&logoColor=white)" alt="Microservices" />
+\</p>
 
 ### 🎨 Design Tools
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=figma,canva" />
-</p>
+
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=figma,canva](https://skillicons.dev/icons?i=figma,canva)" alt="Figma, Canva" />
+\</p>
+
 ---
 
 ## 💡 Featured Projects
@@ -137,15 +145,27 @@ An NLP-based machine learning application that categorizes financial complaint n
 
 ## 📊 GitHub Statistics
 
-\<p align="center">   \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=DeepanshuT25&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=DeepanshuT25\&show_icons=true\&theme=tokyonight\&hide_border=true)" />   \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=DeepanshuT25&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=DeepanshuT25\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
+\<p align="center">   \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=DeepanshuT25&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=DeepanshuT25\&show_icons=true\&theme=tokyonight\&hide_border=true)" alt="GitHub Stats" />   \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=DeepanshuT25&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=DeepanshuT25\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages" /> \</p>
 
-\<p align="center">   \<img width="95%" src="[https://github-readme-streak-stats.herokuapp.com/?user=DeepanshuT25&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=DeepanshuT25\&theme=tokyonight\&hide_border=true)" /> \</p>
+\<p align="center">   \<img width="95%" src="[https://github-readme-streak-stats.herokuapp.com/?user=DeepanshuT25&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=DeepanshuT25\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak" /> \</p>
 
 ---
 
 ## 🤝 Connect With Me
 
-\<p align="left">   \<a href="[https://www.linkedin.com/in/deepanshu-chauhan-89231a297](https://www.linkedin.com/in/deepanshu-chauhan-89231a297)">     \<img src="[https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="[https://github.com/DeepanshuT25](https://github.com/DeepanshuT25)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="mailto\:deepanshuchauhan1211\@gmail.com">     \<img src="[https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a> \</p>
+\<p align="left">
+&#x20; \<a href="[https://www.linkedin.com/in/deepanshu-chauhan-89231a297](https://www.linkedin.com/in/deepanshu-chauhan-89231a297)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn" />
+&#x20; \</a>
+&#x20; \<a href="[https://github.com/DeepanshuT25](https://github.com/DeepanshuT25)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub" />
+&#x20; \</a>
+&#x20; \<a href="mailto\:deepanshuchauhan1211\@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Gmail" />
+&#x20; \</a>
+\</p>
+
+📧 **Email:** [deepanshuchauhan1211@gmail.com](mailto\:deepanshuchauhan1211@gmail.com)
 
 ---
 
